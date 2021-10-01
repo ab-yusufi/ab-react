@@ -1,12 +1,13 @@
 import React, { Fragment } from "react";
 import "./Template.css";
-import Navbar from "./components/Navbar";
-import Masthead from "./components/Masthead";
-import Portfolio from "./components/Portfolio";
-import About from "./components/About";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
-import Copyright from "./components/Copyright";
+import Navbar from "./layouts/Navbar";
+import Masthead from "./layouts/Masthead";
+import Portfolio from "./layouts/Portfolio";
+import About from "./layouts/About";
+import Contact from "./layouts/Contact";
+import Footer from "./layouts/Footer";
+import Copyright from "./layouts/Copyright";
+import PortfolioModal from "./layouts/PortfolioModal";
 
 const Template = () => {
   return (
@@ -18,6 +19,7 @@ const Template = () => {
       <Contact />
       <Footer />
       <Copyright />
+      <PortfolioModal />
     </Fragment>
   );
 };
