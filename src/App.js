@@ -1,7 +1,15 @@
 import React from "react";
+import { BrowserRouter as Router, Switch, Route } from "react-router-dom";
+import Template from "./projects/template/Template";
 
 function App() {
-  return <h1>Hello World</h1>;
+  return (
+    <Router>
+      <Switch>
+        <Route path="/template" component={Template} />
+      </Switch>
+    </Router>
+  );
 }
 
 export default App;
