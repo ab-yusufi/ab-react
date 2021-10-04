@@ -16,6 +16,7 @@ function App() {
         <GithubFinder>
           <Route exact path="/git-finder" component={GithubFinder} />
         </GithubFinder>
+        <Route exact path="*" component={TicTacToe} />
       </Switch>
     </Router>
   );
