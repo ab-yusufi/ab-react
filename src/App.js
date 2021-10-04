@@ -5,6 +5,9 @@ import TicTacToe from "./projects/tictactoe/TicTacToe";
 import TodoApp from "./projects/todo-app/TodoApp";
 import GithubFinder from "./projects/github-finder/GithubFinder";
 import Projects from "./projects/Projects";
+import ContactApp from "./projects/contact-app/ContactApp";
+
+import "bootstrap/dist/css/bootstrap.min.css";
 
 function App() {
   return (
@@ -14,9 +17,8 @@ function App() {
         <Route exact path="/template" component={Template} />
         <Route exact path="/tictactoe" component={TicTacToe} />
         <Route exact path="/todoapp" component={TodoApp} />
-        <GithubFinder>
-          <Route exact path="/git-finder" component={GithubFinder} />
-        </GithubFinder>
+        <Route path="/git-finder" component={GithubFinder} />
+        <Route path="/contact" component={ContactApp} />
         <Route path="*" component={TicTacToe} />
       </Switch>
     </Router>

@@ -16,6 +16,9 @@ const Projects = () => {
       <Link to="/git-finder">
         <h3>Github Finder with Firebase Auth</h3>
       </Link>
+      <Link to="/contact">
+        <h3>Contact App with Firebase Storage</h3>
+      </Link>
     </div>
   );
 };
