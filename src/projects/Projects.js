@@ -1,0 +1,23 @@
+import React from "react";
+import { Link } from "react-router-dom";
+
+const Projects = () => {
+  return (
+    <div>
+      <Link to="/tictactoe">
+        <h3>TicTacToe</h3>
+      </Link>
+      <Link to="/template">
+        <h3>Bootstrap Template</h3>
+      </Link>
+      <Link to="/todoapp">
+        <h3>Todo App with Context API and localStorage</h3>
+      </Link>
+      <Link to="/git-finder">
+        <h3>Github Finder with Firebase Auth</h3>
+      </Link>
+    </div>
+  );
+};
+
+export default Projects;
