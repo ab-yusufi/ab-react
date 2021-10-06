@@ -8,6 +8,7 @@ import Projects from "./projects/Projects";
 import ContactApp from "./projects/contact-app/ContactApp";
 
 import "bootstrap/dist/css/bootstrap.min.css";
+import Newzzy from "./projects/newzzy/Newzzy";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         <Route exact path="/todoapp" component={TodoApp} />
         <Route path="/git-finder" component={GithubFinder} />
         <Route path="/contact" component={ContactApp} />
+        <Route path="/newzzy" component={Newzzy} />
         <Route path="*" component={TicTacToe} />
       </Switch>
     </Router>

@@ -19,6 +19,9 @@ const Projects = () => {
       <Link to="/contact">
         <h3>Contact App with Firebase Storage</h3>
       </Link>
+      <Link to="/newzzy">
+        <h3>Newzzy - A News App with newsapi</h3>
+      </Link>
     </div>
   );
 };
