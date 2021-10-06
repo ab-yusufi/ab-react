@@ -34,7 +34,7 @@ const TodoForm = () => {
   };
 
   return (
-    <Form onSubmit={handleSubmit}>
+    <Form onSubmit={handleSubmit} className="todoForm">
       <FormGroup>
         <InputGroup>
           <Input

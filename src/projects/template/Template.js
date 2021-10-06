@@ -11,7 +11,7 @@ import PortfolioModal from "./layouts/PortfolioModal";
 
 const Template = () => {
   return (
-    <Fragment>
+    <div className="tempContainer">
       <Navbar />
       <Masthead />
       <Portfolio />
@@ -20,7 +20,7 @@ const Template = () => {
       <Footer />
       <Copyright />
       <PortfolioModal />
-    </Fragment>
+    </div>
   );
 };
 

@@ -1,9 +1,10 @@
 import React from "react";
+import "./Project.css";
 import { Link } from "react-router-dom";
 
 const Projects = () => {
   return (
-    <div>
+    <div className="proContainer text-center d-flex justify-content-center align-items-center flex-column">
       <Link to="/tictactoe">
         <h3>TicTacToe</h3>
       </Link>

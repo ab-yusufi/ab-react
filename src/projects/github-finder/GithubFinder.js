@@ -36,16 +36,16 @@ firebase.initializeApp(firebaseConfig);
 const GithubFinder = ({ children }) => {
   const [user, setUser] = useState(null);
   return (
-    <Fragment>
+    <div className="gitContainer">
       <ToastContainer />
       <UserContext.Provider value={{ user, setUser }}>
         <Header />
         <Route exact path="/git-finder" component={Home} />
         <Route exact path="/git-finder/signin" component={Signin} />
         <Route exact path="/git-finder/signup" component={Signup} />
-        <Footer />
       </UserContext.Provider>
-    </Fragment>
+      <Footer />
+    </div>
   );
 };
 

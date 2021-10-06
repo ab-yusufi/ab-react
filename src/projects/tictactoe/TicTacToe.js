@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, Fragment } from "react";
 import Icon from "./components/Icon";
 
 import { ToastContainer, toast } from "react-toastify";
@@ -100,57 +100,63 @@ const TicTacToe = () => {
   };
 
   return (
-    <Container className="container">
-      <ToastContainer position="bottom-center" />
-      <Row>
-        <Col>
-          {winMessage ? (
-            <div className="mb-2 mt-2">
-              <h1 className="text-success text-uppercase text-center">
-                {winMessage}
-              </h1>
-              <Button
-                color="info"
-                block
-                onClick={reloadGame}
-                className="center"
-              >
-                Reload the game
-              </Button>
-            </div>
-          ) : (
-            <h1 className="text-center text-primary mb-3 display-3">
-              {isCross ? <Icon name={"cross"} /> : <Icon name={"circle"} />}
-            </h1>
-          )}
-          <div className="gridContainer">
-            <div className="grid">
-              {itemArray.map((item, index) => (
-                <Card
-                  onClick={() => changeItem(index)}
-                  className={
-                    winners.includes(index)
-                      ? "card bg-success"
-                      : "card bg-warning"
-                  }
-                  key={index}
+    <div className="tMainContainer">
+      <Container className="tSubContainer">
+        <ToastContainer position="bottom-center" />
+        <Row>
+          <Col>
+            {winMessage ? (
+              <div className="mb-2 mt-2">
+                <h1 className="text-success text-uppercase text-center">
+                  {winMessage}
+                </h1>
+                <Button
+                  color="info"
+                  block
+                  onClick={reloadGame}
+                  className="center"
                 >
-                  <CardBody className="box">
-                    <h3
-                      className={
-                        winners.includes(index) ? "text-white" : "text-dark"
-                      }
-                    >
-                      <Icon name={item} />
-                    </h3>
-                  </CardBody>
-                </Card>
-              ))}
+                  Reload the game
+                </Button>
+              </div>
+            ) : (
+              <h1 className="text-center text-primary mb-3 display-3">
+                {isCross ? (
+                  <Icon name={"cross"} className="tIcon" />
+                ) : (
+                  <Icon name={"circle"} className="tIcon" />
+                )}
+              </h1>
+            )}
+            <div className="gridContainer">
+              <div className="grid">
+                {itemArray.map((item, index) => (
+                  <Card
+                    onClick={() => changeItem(index)}
+                    className={
+                      winners.includes(index)
+                        ? "tCard bg-success"
+                        : "tCard bg-warning"
+                    }
+                    key={index}
+                  >
+                    <CardBody className="box">
+                      <h3
+                        className={
+                          winners.includes(index) ? "text-white" : "text-dark"
+                        }
+                      >
+                        <Icon name={item} className="tIcon" />
+                      </h3>
+                    </CardBody>
+                  </Card>
+                ))}
+              </div>
             </div>
-          </div>
-        </Col>
-      </Row>
-    </Container>
+          </Col>
+        </Row>
+      </Container>
+    </div>
   );
 };
 

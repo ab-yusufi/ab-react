@@ -19,7 +19,7 @@ const Contacts = () => {
   // handle fab icon button click
   // will set in state of the contact to update and send it to the contact/add route
   const AddContact = () => {
-    //TODO: use dispatch to send user to add contact screen
+    //se dispatch to send user to add contact screen
     dispatch({
       type: CONTACT_TO_UPDATE,
       payload: null,
@@ -54,7 +54,7 @@ const Contacts = () => {
           ))}
         </ListGroup>
       )}
-      <MdAdd className="fab icon " onClick={AddContact} />
+      <MdAdd className="addContactIcon icon" onClick={AddContact} />
     </Container>
   );
 };

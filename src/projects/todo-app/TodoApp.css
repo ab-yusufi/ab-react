@@ -6,16 +6,17 @@
   box-sizing: border-box;
 }
 
-body {
+.todoContainer {
+  min-height: 100vh;
   position: relative;
-  background-color: rgb(104, 104, 104) !important;
+  background: linear-gradient(to right, #485563, #29323c);
 }
 h1 {
   text-align: center;
-  margin-top: 20px;
+  padding-top: 20px;
   color: aliceblue;
 }
-form {
+.todoForm {
   max-width: 60%;
   min-width: 300px;
   margin: 2rem auto;

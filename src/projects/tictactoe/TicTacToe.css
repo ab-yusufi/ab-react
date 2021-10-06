@@ -1,4 +1,4 @@
-body {
+.tMainContainer {
   background-color: #030200;
   min-height: 100vh;
   width: 100%;
@@ -8,8 +8,8 @@ body {
   cursor: url("./assets/cross.svg"), default;
 }
 
-.container {
-  width: 500px;
+.tSubContainer {
+  width: 500px !important;
 }
 
 .grid {
@@ -25,23 +25,23 @@ body {
   justify-content: center;
   align-items: center;
 }
-.icon {
+.tIcon {
   font-size: 35px;
   color: #ffffff;
 }
 
-.card {
-  cursor: url("./assets/cross.svg"), pointer;
+.tCard {
+  cursor: url("./assets/cross.png"), pointer;
 }
 
 @media (max-width: 768px) {
   .container {
-    width: 400px;
+    width: 400px !important;
   }
 }
 
 @media (max-width: 520px) {
   .container {
-    width: 300px;
+    width: 300px !important;
   }
 }

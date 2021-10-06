@@ -1,4 +1,4 @@
-import React, { useReducer, useEffect } from "react";
+import React, { useReducer, useEffect, Fragment } from "react";
 import { Container } from "reactstrap";
 import "bootstrap/dist/css/bootstrap.min.css";
 
@@ -19,13 +19,15 @@ const TodoApp = () => {
   }, [todos]);
 
   return (
-    <TodoProvider>
-      <Container fluid>
-        <h1>Todo App with Context API and LocalStorage</h1>
-        <TodoForm />
-        <Todos />
-      </Container>
-    </TodoProvider>
+    <div className="todoContainer">
+      <TodoProvider>
+        <Container fluid>
+          <h1>Todo App with Context API and LocalStorage</h1>
+          <TodoForm />
+          <Todos />
+        </Container>
+      </TodoProvider>
+    </div>
   );
 };
 

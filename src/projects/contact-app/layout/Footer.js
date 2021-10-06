@@ -1,10 +1,10 @@
-//TODO: DONE Export the Footer
+//Export the Footer
 import React from "react";
 
 const Footer = () => {
   return (
-    <footer className="bg-info text-center pt-3 pb-2 mt-5 sticky-bottom">
-      A simple Contact App
+    <footer className="bg-info w-100 text-center text-light py-3 position-absolute bottom-0">
+      A Simple Contact App
     </footer>
   );
 };

@@ -1,4 +1,4 @@
-import React, { useReducer, useEffect } from "react";
+import React, { useReducer, useEffect, Fragment } from "react";
 
 import { Container } from "reactstrap";
 
@@ -79,21 +79,22 @@ const ContactApp = () => {
   }, []);
 
   return (
-    <Router>
-      <ContactContext.Provider value={{ state, dispatch }}>
-        <ToastContainer />
-        <Header />
-        <Container>
-          <Switch>
-            <Route exact path="/contact" component={Contacts} />
-            <Route exact path="/contact/add" component={AddContact} />
-            <Route exact path="/contact/view" component={ViewContact} />
-          </Switch>
-        </Container>
-
-        <Footer />
-      </ContactContext.Provider>
-    </Router>
+    <Fragment className="contactContainer">
+      <Router>
+        <ContactContext.Provider value={{ state, dispatch }}>
+          <ToastContainer />
+          <Header />
+          <Container>
+            <Switch>
+              <Route exact path="/contact" component={Contacts} />
+              <Route exact path="/contact/add" component={AddContact} />
+              <Route exact path="/contact/view" component={ViewContact} />
+            </Switch>
+          </Container>
+          <Footer />
+        </ContactContext.Provider>
+      </Router>
+    </Fragment>
   );
 };
 
