@@ -3,7 +3,7 @@ import React from "react";
 const NewsCard = ({ detail }) => {
   return (
     <div className="card w-75 text-center mx-auto my-5">
-      <img className="card-img-top" src={detail?.urlToImage} alt="" />
+      <img className="card-img-top" src={detail?.image} alt="" />
       <div className="card-body">
         <h5 className="card-title">{detail.title}</h5>
         <p className="card-text">{detail.description}</p>

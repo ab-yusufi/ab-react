@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 const Navbar = ({ category, setCategory }) => {
   return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-primary">
-      <Link className="navbar-brand" to="/newzzy">
+      <Link className="navbar-brand" to="/">
         Newzzy
       </Link>
       <button
@@ -21,10 +21,12 @@ const Navbar = ({ category, setCategory }) => {
       <div className="collapse navbar-collapse" id="navbarNav">
         <ul className="navbar-nav">
           <li
-            className={"nav-item " + (category === "general" ? "active" : "")}
-            onClick={() => setCategory("general")}
+            className={
+              "nav-item " + (category === "breaking-news" ? "active" : "")
+            }
+            onClick={() => setCategory("breaking-news")}
           >
-            <Link className="nav-link" to="/newzzy/general">
+            <Link className="nav-link" to="/general">
               General
             </Link>
           </li>
@@ -34,7 +36,7 @@ const Navbar = ({ category, setCategory }) => {
             }
             onClick={() => setCategory("technology")}
           >
-            <Link className="nav-link" to="/newzzy/tech">
+            <Link className="nav-link" to="/tech">
               Tech
             </Link>
           </li>
@@ -42,7 +44,7 @@ const Navbar = ({ category, setCategory }) => {
             className={"nav-item " + (category === "business" ? "active" : "")}
             onClick={() => setCategory("business")}
           >
-            <Link className="nav-link" to="/newzzy/business">
+            <Link className="nav-link" to="/business">
               Business
             </Link>
           </li>
@@ -50,7 +52,7 @@ const Navbar = ({ category, setCategory }) => {
             className={"nav-item " + (category === "science" ? "active" : "")}
             onClick={() => setCategory("science")}
           >
-            <Link className="nav-link" to="/newzzy/science">
+            <Link className="nav-link" to="/science">
               Science
             </Link>
           </li>
@@ -58,7 +60,7 @@ const Navbar = ({ category, setCategory }) => {
             className={"nav-item " + (category === "health" ? "active" : "")}
             onClick={() => setCategory("health")}
           >
-            <Link className="nav-link" to="/newzzy/health">
+            <Link className="nav-link" to="/health">
               Health
             </Link>
           </li>
@@ -66,7 +68,7 @@ const Navbar = ({ category, setCategory }) => {
             className={"nav-item " + (category === "sports" ? "active" : "")}
             onClick={() => setCategory("sports")}
           >
-            <Link className="nav-link" to="/newzzy/sports">
+            <Link className="nav-link" to="/sports">
               Sports
             </Link>
           </li>

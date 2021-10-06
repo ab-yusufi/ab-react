@@ -9,13 +9,13 @@ function Newzzy() {
   const [isLoading, setIsLoading] = useState(true);
   const [totalResults, setTotalResults] = useState();
   const [details, setDetails] = useState([]);
-  const [category, setCategory] = useState("general");
+  const [category, setCategory] = useState("breaking-news");
   const [query, setQuery] = useState("");
-  const [refreshing, setRefreshing] = useState(false);
-  const [index, setIndex] = useState(0);
 
-  const URL = `https://newsapi.org/v2/top-headlines?country=in&pageSize=30&category=${category}&apiKey=${process.env.REACT_APP_NEWZZY_KEY}`;
-  const querySearch = `https://newsapi.org/v2/everything?q="${query}"&language=en&apiKey=${process.env.REACT_APP_NEWZZY_KEY}`;
+  const URL = `https://gnews.io/api/v4/top-headlines?country=in&lang=en&topic=${category}&token=${process.env.REACT_APP_GNEWS_KEY}`;
+
+  // const URL = `https://newsapi.org/v2/top-headlines?country=in&pageSize=30&category=${category}&apiKey=${process.env.REACT_APP_NEWZZY_KEY}`;
+  // const querySearch = `https://newsapi.org/v2/everything?q="${query}"&language=en&apiKey=${process.env.REACT_APP_NEWZZY_KEY}`;
 
   useEffect(() => {
     getNews();
@@ -49,14 +49,7 @@ function Newzzy() {
       ) : (
         <div className="container">
           {details.map((detail, i) => (
-            <NewsCard
-              key={i}
-              detail={detail}
-              onClick={() => {
-                setIndex(i);
-                console.log(index);
-              }}
-            />
+            <NewsCard key={i} detail={detail} />
           ))}
         </div>
       )}
